@@ -1,0 +1,7 @@
+# Ignore common generated folders
+**/node_modules/
+**/target/
+**/.idea/
+**/.cache/
+**/dist/
+**/build/
